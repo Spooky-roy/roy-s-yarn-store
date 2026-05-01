@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbo Crochet - الحياكة اليدوية</title>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- تنسيقات الموقع (CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- الجزء العلوي من الموقع -->
+    <header class="glass-header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="media/logo.JPG" alt="Carbo Crochet Logo" class="brand-logo"
+                    onerror="this.src='https://via.placeholder.com/80/F7EBE8/1B4332?text=Logo'">
+                <h1>كاربو كروشيه</h1>
+            </div>
+            <nav class="center-nav">
+                <ul>
+                    <li><a href="#hero" class="nav-link">الرئيسية</a></li>
+                    <li><a href="#wool" class="nav-link">الصوف</a></li>
+                    <li><a href="#hooks" class="nav-link">السنارات</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="#contact" class="btn-primary btn-small">اتصل بنا</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الفعلي -->
+    <main>
+        <section id="home" class="hero transform-animate fade-in-up">
+            <h2>خيوط صوف ساحرة لكل إبداعاتك</h2>
+            <p>
+                مرحباً بكم في كاربو كروشيه! الوجهة الأولى لعشاق الحياكة اليدوية.
+                نحن نوفر لكم أجود أنواع خيوط الصوف الطبيعي والمخلوط، بألوان ساحرة لتلهم إبداعاتكم (نعم، سحرية مثل
+                ضفدعنا!).
+                مهما كان مشروعك القادم، شال دافئ أو كنزة شتوية، خيوطنا هي خيارك الأمثل لنتيجة مذهلة.
+            </p>
+            <!-- أزرار التفاعل -->
+            <div class="hero-buttons">
+                <button class="btn-primary transform-animate" onclick="showWelcomeMessage()">ألقِ التحية
+                    السحرية</button>
+                <a href="https://www.instagram.com/carbo_crochet/?hl=en" target="_blank"
+                    class="btn-secondary transform-animate">زوروا متجرنا على إنستغرام <span
+                        style="margin-right: 5px;">📷</span></a>
+            </div>
+        </section>
+
+        <!-- مميزات الصوف -->
+        <section id="quality" class="features fade-in-up delayed">
+            <h3>لماذا تختار صوف كاربو كروشيه؟</h3>
+            <p class="section-subtitle">نحن ننتقي خيوط الصوف بعناية فائقة لتناسب كافة مشاريعك اليدوية بحب وإتقان.</p>
+            <div class="grid-container features-grid">
+                <div class="feature-card transform-animate">
+                    <div class="feature-icon">☁️</div>
+                    <h4>نعومة فائقة</h4>
+                    <p>صوف معالج بامتياز ليمنحك ملمساً حريرياً، مريح جداً على البشرة ومناسب لجميع الأعمار.</p>
+                </div>
+                <div class="feature-card transform-animate">
+                    <div class="feature-icon">🎨</div>
+                    <h4>ألوان مفعمة بالحياة</h4>
+                    <p>تشكيلة واسعة من الألوان الساحرة المصبوغة بدقة لتدوم طويلاً ولتحافظ على لمعانها بعد كل غسلة.</p>
+                </div>
+                <div class="feature-card transform-animate">
+                    <div class="feature-icon">🧶</div>
+                    <h4>متانة وجودة</h4>
+                    <p>خيوط قوية ومترابطة تحمي قطعتك الفنية من التنسيل وتضمن لها عمراً طويلاً لسنوات قادمة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- الإحصائيات والأرقام -->
+        <section class="stats fade-in-up delayed">
+            <div class="grid-container stats-grid">
+                <div class="stat-card transform-animate">
+                    <div class="stat-number">١٥٠٠+</div>
+                    <div class="stat-text">طالب وعميل سعيد</div>
+                </div>
+                <div class="stat-card transform-animate">
+                    <div class="stat-number">٥٠+</div>
+                    <div class="stat-text">لون صوف ساحر</div>
+                </div>
+                <div class="stat-card transform-animate">
+                    <div class="stat-number">١٠٠٪</div>
+                    <div class="stat-text">طبيعي ومضمون</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الصوف -->
+        <section id="wool" class="gallery fade-in-up delayed">
+            <h3>تشكيلة خيوط الصوف الفاخرة</h3>
+            <div class="grid-container">
+                <div class="card transform-animate">
+                    <img src="media/1.JPG" alt="خيوط صوف سميكة">
+                    <div class="card-content">خيوط صوف سميكة (Chunky)</div>
+                </div>
+                <div class="card transform-animate">
+                    <img src="media/2.JPG" alt="صوف ميرينو ناعم">
+                    <div class="card-content">خيوط صوف طبيعية وناعمة</div>
+                </div>
+                <div class="card transform-animate">
+                    <img src="media/5.JPG" alt="خيوط ملونة">
+                    <div class="card-content">مجموعة ألوان الباستيل</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم السنارات -->
+        <section id="hooks" class="gallery fade-in-up delayed">
+            <h3>أفضل سنارات وأدوات الحياكة</h3>
+            <div class="grid-container">
+                <div class="card transform-animate">
+                    <img src="media/3.JPG" alt="سنارة كروشيه ألمنيوم">
+                    <div class="card-content">سنارة ألمنيوم متينة للعمل السريع</div>
+                </div>
+                <div class="card transform-animate">
+                    <img src="media/4.JPG" alt="سنارة بمقبض سيليكون">
+                    <div class="card-content">سنارات بمقبض سيليكون مريح لليد</div>
+                </div>
+                <div class="card transform-animate">
+                    <img src="media/6.JPG" alt="طقم سنارات احترافي">
+                    <div class="card-content">طقم سنارات احترافي بجميع المقاسات</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- آراء عملائنا -->
+        <section class="reviews fade-in-up delayed">
+            <h3>ماذا يقول عنا عشاق الحياكة؟</h3>
+            <div class="grid-container">
+                <div class="review-card transform-animate">
+                    <p class="review-text">"صوف كاربو كروشيه غيّر طريقتي في الحياكة! النعومة خيالية والألوان تفتح النفس.
+                        أنصح به بشدة."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">س</div>
+                        <div class="reviewer-info">
+                            <strong>سارة أحمد</strong>
+                            <span>صانعة محتوى كروشيه</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card transform-animate">
+                    <p class="review-text">"أفضل جودة خيوط جربتها حتى الآن، القطع ما توبر بعد الغسيل وسهلة جداً في
+                        التعامل اثناء الشغل."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">ن</div>
+                        <div class="reviewer-info">
+                            <strong>نورة خالد</strong>
+                            <span>هاوية حياكة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card transform-animate">
+                    <p class="review-text">"التوصيل كان سريعاً جداً والتغليف كان لطيفاً، شعرت وكأنني أستلم هدية! سأطلب
+                        المزيد بكل تأكيد."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">م</div>
+                        <div class="reviewer-info">
+                            <strong>رؤى حيدر</strong>
+                            <span>صاحبة مشروع صغير</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- النشرة البريدية -->
+        <section class="newsletter fade-in-up delayed">
+            <div class="newsletter-content">
+                <h3>انضم إلى مجتمع كاربو كروشيه السحري</h3>
+                <p>اشترك معنا لتحصل على عروض حصرية، أحدث ألوان الصوف، ونصائح مجانية للحياكة.</p>
+                <div class="subscribe-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني هنا...">
+                    <button class="btn-primary" onclick="showWelcomeMessage()">اشترك الآن</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer id="contact">
+        <div class="footer-content">
+            <p>&copy; تم تصميم الموقع بواسطة الطالبة رؤى حيدر ماجد - كاربو كروشيه 2026</p>
+        </div>
+    </footer>
+
+    <!-- حاوية إشعارات Toast -->
+    <div id="toast-container"></div>
+
+    <!-- كود الجافا سكريبت -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
